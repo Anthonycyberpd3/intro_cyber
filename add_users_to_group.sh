@@ -11,4 +11,4 @@ do
 done
  # usermod -aG changes the users group to the one mentioned followed with the users name
 echo "Successfully created users"
-# command structure " optional elevated abilities,comm name, option 1, option arg, "
+# command structure " optional elevated abilities,comm name, option 1, option arg, 
