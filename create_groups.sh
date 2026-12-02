@@ -11,4 +11,4 @@ do
 done
 
 echo "Successfully created users"
-# command structure " optional elevated abilities,comm name, option 1, option arg, "
+# command structure " optional elevated abilities,comm name, option 1, option arg, 
